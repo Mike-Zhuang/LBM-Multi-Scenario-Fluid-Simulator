@@ -13,6 +13,10 @@
 
 > 证书已取得，仓库与个人主页均按正式登记信息展示。
 
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
+
 ## 核心功能
 
 - 张量化 LBM D2Q9 求解：使用 NumPy Broadcasting 完成碰撞、迁移与宏观量计算，减少逐点循环。
