@@ -5,11 +5,13 @@
 ## 知识产权状态
 
 - Software Copyright Registration: 基于格子玻尔兹曼方法的多场景流体动态演化仿真系统 V1.0
-- Status: software copyright registration in progress
-- Registration No.: 待证书签发后补充
-- Copyright Owner: Zhuang Chengbo / 庄程博
+- Status: software copyright registered
+- Certificate No.: 软著登字第17840259号
+- Registration No.: 2026SR0625978
+- Certificate Date: 2026-05-27
+- Copyright Owners: Zhuang Chengbo / 庄程博; Ma Rujin / 马如进
 
-> 当前仓库只声明“登记中”，未在取得登记号前写作已授权或已登记。
+> 证书已取得，仓库与个人主页均按正式登记信息展示。
 
 ## 核心功能
 
